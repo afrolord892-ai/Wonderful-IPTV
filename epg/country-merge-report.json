@@ -336,8 +336,8 @@
     "PR": "HTTP Error 404: Not Found",
     "PS": "HTTP Error 404: Not Found",
     "QA": "HTTP Error 404: Not Found",
-    "SN": "HTTP Error 404: Not Found",
     "SK": "HTTP Error 404: Not Found",
+    "SN": "HTTP Error 404: Not Found",
     "TZ": "HTTP Error 404: Not Found",
     "UZ": "HTTP Error 404: Not Found",
     "ZM": "HTTP Error 404: Not Found"
@@ -349,8 +349,8 @@
     "BG/bulgaria1": "HTTP Error 404: Not Found",
     "BG/bulgaria2": "HTTP Error 404: Not Found",
     "BG/bulgaria4": "HTTP Error 404: Not Found",
-    "CH/switzerland2": "HTTP Error 404: Not Found",
     "CH/switzerland3": "HTTP Error 404: Not Found",
+    "CH/switzerland2": "HTTP Error 404: Not Found",
     "CH/switzerland4": "HTTP Error 404: Not Found",
     "CI/ivorycoast1": "HTTP Error 404: Not Found",
     "CL/chile1": "HTTP Error 404: Not Found",
@@ -474,23 +474,23 @@
   "open_epg_feed_results": {
     "AL/albania": {
       "mapped_channels": 11,
-      "programmes_added": 188
+      "programmes_added": 244
     },
     "AR/argentina": {
       "mapped_channels": 25,
-      "programmes_added": 495
+      "programmes_added": 224
     },
     "AT/austria": {
       "mapped_channels": 6,
-      "programmes_added": 87
+      "programmes_added": 113
     },
     "AU/australia": {
       "mapped_channels": 7,
-      "programmes_added": 329
+      "programmes_added": 183
     },
     "BA/bosnia": {
       "mapped_channels": 8,
-      "programmes_added": 327
+      "programmes_added": 348
     },
     "BB/barbados": {
       "mapped_channels": 0,
@@ -498,67 +498,67 @@
     },
     "BE/belgium": {
       "mapped_channels": 8,
-      "programmes_added": 27
+      "programmes_added": 37
     },
     "BO/bolivia": {
       "mapped_channels": 2,
-      "programmes_added": 103
+      "programmes_added": 61
     },
     "BR/brazil": {
       "mapped_channels": 32,
-      "programmes_added": 739
+      "programmes_added": 827
     },
     "CA/canada": {
       "mapped_channels": 19,
-      "programmes_added": 177
+      "programmes_added": 168
     },
     "DE/germany": {
       "mapped_channels": 28,
-      "programmes_added": 906
+      "programmes_added": 448
     },
     "DK/denmark": {
       "mapped_channels": 8,
-      "programmes_added": 326
+      "programmes_added": 395
     },
     "ES/spain": {
       "mapped_channels": 57,
-      "programmes_added": 2783
+      "programmes_added": 1364
     },
     "FI/finland": {
       "mapped_channels": 16,
-      "programmes_added": 167
+      "programmes_added": 348
     },
     "FR/france": {
       "mapped_channels": 46,
-      "programmes_added": 441
+      "programmes_added": 573
     },
     "GB/unitedkingdom": {
       "mapped_channels": 62,
-      "programmes_added": 1791
+      "programmes_added": 2091
     },
     "GR/greece": {
       "mapped_channels": 16,
-      "programmes_added": 447
+      "programmes_added": 464
     },
     "GT/guatemala": {
       "mapped_channels": 2,
-      "programmes_added": 1
+      "programmes_added": 0
     },
     "HN/honduras": {
       "mapped_channels": 7,
-      "programmes_added": 0
+      "programmes_added": 2
     },
     "HR/croatia": {
       "mapped_channels": 14,
-      "programmes_added": 341
+      "programmes_added": 368
     },
     "ID/indonesia": {
       "mapped_channels": 23,
-      "programmes_added": 700
+      "programmes_added": 701
     },
     "IE/ireland": {
       "mapped_channels": 9,
-      "programmes_added": 110
+      "programmes_added": 108
     },
     "IL/israel": {
       "mapped_channels": 0,
@@ -566,11 +566,11 @@
     },
     "IN/india": {
       "mapped_channels": 226,
-      "programmes_added": 4849
+      "programmes_added": 4970
     },
     "IS/iceland": {
       "mapped_channels": 3,
-      "programmes_added": 166
+      "programmes_added": 161
     },
     "JM/jamaica": {
       "mapped_channels": 0,
@@ -578,43 +578,43 @@
     },
     "LT/lithuania": {
       "mapped_channels": 8,
-      "programmes_added": 402
+      "programmes_added": 449
     },
     "MD/moldova": {
       "mapped_channels": 4,
-      "programmes_added": 263
+      "programmes_added": 240
     },
     "NL/netherlands": {
       "mapped_channels": 13,
-      "programmes_added": 616
+      "programmes_added": 859
     },
     "NO/norway": {
       "mapped_channels": 5,
-      "programmes_added": 258
+      "programmes_added": 267
     },
     "NZ/newzealand": {
       "mapped_channels": 11,
-      "programmes_added": 10
+      "programmes_added": 5
     },
     "PE/peru": {
       "mapped_channels": 8,
-      "programmes_added": 197
+      "programmes_added": 82
     },
     "PL/poland": {
       "mapped_channels": 113,
-      "programmes_added": 737
+      "programmes_added": 776
     },
     "PT/portugal": {
       "mapped_channels": 15,
-      "programmes_added": 297
+      "programmes_added": 314
     },
     "RO/romania": {
       "mapped_channels": 31,
-      "programmes_added": 455
+      "programmes_added": 431
     },
     "RU/russia": {
       "mapped_channels": 71,
-      "programmes_added": 4629
+      "programmes_added": 3695
     },
     "SA/saudiarabia": {
       "mapped_channels": 0,
@@ -622,7 +622,7 @@
     },
     "SI/slovenia": {
       "mapped_channels": 3,
-      "programmes_added": 96
+      "programmes_added": 104
     },
     "TT/trinidad": {
       "mapped_channels": 0,
@@ -630,15 +630,15 @@
     },
     "UA/ukraine": {
       "mapped_channels": 16,
-      "programmes_added": 490
+      "programmes_added": 487
     },
     "UY/uruguay": {
       "mapped_channels": 0,
       "programmes_added": 0
     }
   },
-  "direct_provider_programmes_added": 73001,
-  "base_iptv_org_programmes_kept": 7659,
+  "direct_provider_programmes_added": 75714,
+  "base_iptv_org_programmes_kept": 7591,
   "country_feed_results": {
     "AE": {
       "mapped_channels": 0,
@@ -646,7 +646,7 @@
     },
     "AL": {
       "mapped_channels": 5,
-      "programmes_added": 209
+      "programmes_added": 204
     },
     "AM": {
       "mapped_channels": 0,
@@ -654,15 +654,15 @@
     },
     "AR": {
       "mapped_channels": 16,
-      "programmes_added": 1224
+      "programmes_added": 1226
     },
     "AT": {
       "mapped_channels": 7,
-      "programmes_added": 664
+      "programmes_added": 642
     },
     "AU": {
       "mapped_channels": 3,
-      "programmes_added": 134
+      "programmes_added": 131
     },
     "BA": {
       "mapped_channels": 0,
@@ -670,11 +670,11 @@
     },
     "BE": {
       "mapped_channels": 9,
-      "programmes_added": 702
+      "programmes_added": 697
     },
     "BG": {
       "mapped_channels": 6,
-      "programmes_added": 435
+      "programmes_added": 285
     },
     "BO": {
       "mapped_channels": 0,
@@ -682,7 +682,7 @@
     },
     "BR": {
       "mapped_channels": 22,
-      "programmes_added": 2356
+      "programmes_added": 2618
     },
     "BS": {
       "mapped_channels": 0,
@@ -694,23 +694,23 @@
     },
     "CA": {
       "mapped_channels": 25,
-      "programmes_added": 1423
+      "programmes_added": 1468
     },
     "CH": {
       "mapped_channels": 14,
-      "programmes_added": 1432
+      "programmes_added": 1401
     },
     "CL": {
       "mapped_channels": 8,
-      "programmes_added": 528
+      "programmes_added": 525
     },
     "CO": {
       "mapped_channels": 15,
-      "programmes_added": 1572
+      "programmes_added": 1484
     },
     "CR": {
       "mapped_channels": 6,
-      "programmes_added": 325
+      "programmes_added": 302
     },
     "CW": {
       "mapped_channels": 0,
@@ -718,15 +718,15 @@
     },
     "CZ": {
       "mapped_channels": 3,
-      "programmes_added": 670
+      "programmes_added": 655
     },
     "DE": {
       "mapped_channels": 24,
-      "programmes_added": 2225
+      "programmes_added": 2199
     },
     "DK": {
       "mapped_channels": 4,
-      "programmes_added": 425
+      "programmes_added": 451
     },
     "DO": {
       "mapped_channels": 0,
@@ -734,83 +734,83 @@
     },
     "EC": {
       "mapped_channels": 6,
-      "programmes_added": 255
+      "programmes_added": 261
     },
     "EG": {
       "mapped_channels": 1,
-      "programmes_added": 102
+      "programmes_added": 80
     },
     "ES": {
       "mapped_channels": 36,
-      "programmes_added": 3056
+      "programmes_added": 2978
     },
     "FI": {
       "mapped_channels": 13,
-      "programmes_added": 1016
+      "programmes_added": 1026
     },
     "FR": {
       "mapped_channels": 40,
-      "programmes_added": 4656
+      "programmes_added": 4586
     },
     "GB": {
       "mapped_channels": 47,
-      "programmes_added": 4553
+      "programmes_added": 4504
     },
     "GE": {
       "mapped_channels": 1,
-      "programmes_added": 42
+      "programmes_added": 28
     },
     "GH": {
       "mapped_channels": 5,
-      "programmes_added": 94
+      "programmes_added": 93
     },
     "GR": {
       "mapped_channels": 10,
-      "programmes_added": 567
+      "programmes_added": 608
     },
     "GT": {
       "mapped_channels": 2,
-      "programmes_added": 132
+      "programmes_added": 134
     },
     "HK": {
       "mapped_channels": 3,
-      "programmes_added": 351
+      "programmes_added": 349
     },
     "HN": {
       "mapped_channels": 7,
-      "programmes_added": 407
+      "programmes_added": 414
     },
     "HR": {
       "mapped_channels": 19,
-      "programmes_added": 2089
+      "programmes_added": 2118
     },
     "HU": {
       "mapped_channels": 35,
-      "programmes_added": 3161
+      "programmes_added": 3129
     },
     "ID": {
       "mapped_channels": 11,
-      "programmes_added": 587
+      "programmes_added": 573
     },
     "IL": {
       "mapped_channels": 1,
-      "programmes_added": 68
+      "programmes_added": 69
     },
     "IN": {
       "mapped_channels": 109,
-      "programmes_added": 11088
+      "programmes_added": 11058
     },
     "IS": {
       "mapped_channels": 2,
-      "programmes_added": 127
+      "programmes_added": 122
     },
     "IT": {
       "mapped_channels": 32,
-      "programmes_added": 3219
+      "programmes_added": 3326
     },
     "JM": {
       "mapped_channels": 1,
-      "programmes_added": 121
+      "programmes_added": 88
     },
     "JP": {
       "mapped_channels": 6,
@@ -826,7 +826,7 @@
     },
     "LT": {
       "mapped_channels": 4,
-      "programmes_added": 272
+      "programmes_added": 276
     },
     "LU": {
       "mapped_channels": 2,
@@ -834,7 +834,7 @@
     },
     "LV": {
       "mapped_channels": 2,
-      "programmes_added": 217
+      "programmes_added": 206
     },
     "ME": {
       "mapped_channels": 0,
@@ -842,19 +842,19 @@
     },
     "MK": {
       "mapped_channels": 10,
-      "programmes_added": 917
+      "programmes_added": 894
     },
     "MT": {
       "mapped_channels": 2,
-      "programmes_added": 167
+      "programmes_added": 165
     },
     "MX": {
       "mapped_channels": 8,
-      "programmes_added": 408
+      "programmes_added": 410
     },
     "MY": {
       "mapped_channels": 6,
-      "programmes_added": 616
+      "programmes_added": 626
     },
     "NG": {
       "mapped_channels": 5,
@@ -866,15 +866,15 @@
     },
     "NL": {
       "mapped_channels": 3,
-      "programmes_added": 804
+      "programmes_added": 806
     },
     "NO": {
       "mapped_channels": 3,
-      "programmes_added": 382
+      "programmes_added": 410
     },
     "NZ": {
       "mapped_channels": 11,
-      "programmes_added": 394
+      "programmes_added": 439
     },
     "PA": {
       "mapped_channels": 0,
@@ -882,7 +882,7 @@
     },
     "PE": {
       "mapped_channels": 5,
-      "programmes_added": 334
+      "programmes_added": 341
     },
     "PH": {
       "mapped_channels": 4,
@@ -890,39 +890,39 @@
     },
     "PL": {
       "mapped_channels": 94,
-      "programmes_added": 5160
+      "programmes_added": 5059
     },
     "PT": {
       "mapped_channels": 12,
-      "programmes_added": 636
+      "programmes_added": 640
     },
     "PY": {
       "mapped_channels": 5,
-      "programmes_added": 268
+      "programmes_added": 261
     },
     "RO": {
       "mapped_channels": 26,
-      "programmes_added": 2085
+      "programmes_added": 2060
     },
     "RS": {
       "mapped_channels": 17,
-      "programmes_added": 1325
+      "programmes_added": 1310
     },
     "RU": {
       "mapped_channels": 9,
-      "programmes_added": 598
+      "programmes_added": 599
     },
     "SA": {
       "mapped_channels": 9,
-      "programmes_added": 612
+      "programmes_added": 621
     },
     "SE": {
       "mapped_channels": 6,
-      "programmes_added": 408
+      "programmes_added": 397
     },
     "SG": {
       "mapped_channels": 3,
-      "programmes_added": 346
+      "programmes_added": 324
     },
     "SI": {
       "mapped_channels": 5,
@@ -930,19 +930,19 @@
     },
     "SV": {
       "mapped_channels": 4,
-      "programmes_added": 199
+      "programmes_added": 197
     },
     "TH": {
       "mapped_channels": 1,
-      "programmes_added": 101
+      "programmes_added": 108
     },
     "TR": {
       "mapped_channels": 24,
-      "programmes_added": 1889
+      "programmes_added": 1766
     },
     "TT": {
       "mapped_channels": 3,
-      "programmes_added": 247
+      "programmes_added": 285
     },
     "TW": {
       "mapped_channels": 0,
@@ -950,7 +950,7 @@
     },
     "UA": {
       "mapped_channels": 38,
-      "programmes_added": 2584
+      "programmes_added": 2622
     },
     "UG": {
       "mapped_channels": 0,
@@ -958,7 +958,7 @@
     },
     "US": {
       "mapped_channels": 194,
-      "programmes_added": 15675
+      "programmes_added": 15823
     },
     "UY": {
       "mapped_channels": 0,
@@ -970,22 +970,22 @@
     },
     "VN": {
       "mapped_channels": 8,
-      "programmes_added": 916
+      "programmes_added": 918
     },
     "ZA": {
       "mapped_channels": 9,
-      "programmes_added": 622
+      "programmes_added": 633
     },
     "ZW": {
       "mapped_channels": 1,
       "programmes_added": 0
     }
   },
-  "programme_records_in_merged_guide": 192889,
-  "unique_playlist_channels_with_programmes": 3344,
-  "coverage_percent_of_tvg_ids": 12.5,
-  "xmltv_size_bytes": 105852476,
-  "xmltv_gzip_size_bytes": 16409412,
+  "programme_records_in_merged_guide": 193322,
+  "unique_playlist_channels_with_programmes": 3350,
+  "coverage_percent_of_tvg_ids": 12.52,
+  "xmltv_size_bytes": 107290729,
+  "xmltv_gzip_size_bytes": 16375136,
   "match_policy": "Exact TVG/XMLTV ID, or exact normalized display-name match in the same country when unambiguous. No fuzzy name matching and no synthetic programmes.",
   "guide_source": "Direct iptv-org/epg site scrapes, iptv-epg.org country guides, Open-EPG public country guides, and the previous XMLTV guide as a fallback.",
   "filtered_categories": "Unsafe or inappropriate channel labels and programme titles/descriptions are excluded.",
