@@ -2,15 +2,15 @@
   "playlist_stream_entries": 31416,
   "playlist_entries_with_safe_tvg_id": 31416,
   "playlist_unique_tvg_ids": 26754,
-  "matched_guide_channel_ids": 3529,
+  "matched_guide_channel_ids": 3526,
   "matched_source_mapping_counts": {
     "aljazeera.com": 1,
     "digiturk.com.tr": 8,
     "distro.tv": 34,
-    "epgshare01.online": 979,
+    "epgshare01.online": 978,
     "freeview.co.uk": 91,
     "frikanalen.no": 1,
-    "i.mjh.nz": 1812,
+    "i.mjh.nz": 1810,
     "programtv.onet.pl": 197,
     "rtp.pt": 7,
     "snrt.ma": 3,
@@ -22,8 +22,8 @@
     "tvtv.us": 228
   },
   "match_method_counts": {
-    "exact_id": 1242,
-    "unique_name": 2287
+    "exact_id": 1241,
+    "unique_name": 2285
   },
   "ambiguous_name_mappings_skipped": 262,
   "guide_days_requested": 2,

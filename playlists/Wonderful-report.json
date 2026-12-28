@@ -340,17 +340,17 @@
   "epg": {
     "playlist_stream_entries": 31416,
     "playlist_unique_tvg_ids": 26754,
-    "xmltv_channel_ids": 3296,
-    "xmltv_channel_ids_with_programmes": 3296,
-    "playlist_tvg_ids_with_programmes": 3296,
-    "playlist_entries_with_programmes": 4986,
-    "unique_channel_id_coverage_percent": 12.32,
+    "xmltv_channel_ids": 3291,
+    "xmltv_channel_ids_with_programmes": 3291,
+    "playlist_tvg_ids_with_programmes": 3291,
+    "playlist_entries_with_programmes": 4955,
+    "unique_channel_id_coverage_percent": 12.3,
     "guide_days": 2,
     "guide_url": "https://raw.githubusercontent.com/afrolord892-ai/Wonderful-IPTV/main/epg/guide.xml.gz",
     "match_method": "Exact TVG/XMLTV IDs plus exact, unambiguous channel-name mappings within declared source countries.",
     "coverage_target_percent": 80,
     "channels_required_for_80_percent": 21404,
-    "additional_channels_needed_for_80_percent": 18108,
+    "additional_channels_needed_for_80_percent": 18113,
     "guide_window_hours": 72,
     "limitations": "Only channels with a matching public guide source and programme data are covered; unmatched or ambiguous channels remain without EPG.",
     "country_feed_merge": {
@@ -582,127 +582,126 @@
         "ZM",
         "ZW"
       ],
-      "country_feeds_downloaded": [
-        "AD",
-        "AE",
-        "AL",
-        "AM",
-        "AR",
-        "AT",
-        "AU",
-        "BA",
-        "BB",
-        "BE",
-        "BG",
-        "BO",
-        "BR",
-        "BS",
-        "BY",
-        "CA",
-        "CH",
-        "CI",
-        "CL",
-        "CN",
-        "CO",
-        "CR",
-        "CU",
-        "CW",
-        "CY",
-        "CZ",
-        "DE",
-        "DK",
-        "DO",
-        "EC",
-        "EE",
-        "EG",
-        "ES",
-        "FI",
-        "FR",
-        "GE",
-        "GH",
-        "GR",
-        "GT",
-        "HK",
-        "HN",
-        "HR",
-        "HU",
-        "ID",
-        "IE",
-        "IL",
-        "IN",
-        "IS",
-        "IT",
-        "JM",
-        "JP",
-        "KE",
-        "KR",
-        "LB",
-        "LT",
-        "LU",
-        "LV",
-        "MA",
-        "MD",
-        "ME",
-        "MK",
-        "ML",
-        "MT",
-        "MW",
-        "MX",
-        "MY",
-        "MZ",
-        "NA",
-        "NG",
-        "NI",
-        "NL",
-        "NO",
-        "NZ",
-        "PA",
-        "PE",
-        "PH",
-        "PK",
-        "PL",
-        "PR",
-        "PS",
-        "PT",
-        "PY",
-        "QA",
-        "RO",
-        "RS",
-        "RU",
-        "SA",
-        "SE",
-        "SG",
-        "SI",
-        "SK",
-        "SN",
-        "SV",
-        "TH",
-        "TR",
-        "TT",
-        "TW",
-        "TZ",
-        "UA",
-        "UG",
-        "US",
-        "UY",
-        "UZ",
-        "VE",
-        "VN",
-        "ZA",
-        "ZM",
-        "ZW"
-      ],
+      "country_feeds_downloaded": [],
       "country_feed_failures": {
+        "AM": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "AD": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "AE": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "AL": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "AR": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "AT": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "AU": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "BA": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "BB": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "BE": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "BG": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "BO": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "BR": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "BS": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "CA": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "BY": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "CI": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "CN": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "CL": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "CH": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "CO": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "CR": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "CU": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "CW": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "CY": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "CZ": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "DE": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "DK": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "DO": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "EC": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "EE": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "EG": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "ES": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "FI": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "FR": "Unexpected compressed guide content type: text/html; charset=utf-8",
         "GB": "HTTP Error 404: Not Found",
+        "GE": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "GH": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "GR": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "GT": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "HN": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "HK": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "HR": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "HU": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "ID": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "IE": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "IL": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "IN": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "IS": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "IT": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "JM": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "JP": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "KE": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "KR": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "LB": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "LT": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "LU": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "LV": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "MA": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "MD": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "ME": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "MK": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "ML": "Unexpected compressed guide content type: text/html; charset=utf-8",
         "MO": "HTTP Error 404: Not Found",
-        "NC": "HTTP Error 404: Not Found"
+        "MT": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "MW": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "MX": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "MY": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "MZ": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "NA": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "NC": "HTTP Error 404: Not Found",
+        "NG": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "NI": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "NL": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "NO": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "NZ": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "PA": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "PH": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "PE": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "PK": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "PL": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "PR": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "PS": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "PT": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "QA": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "PY": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "RO": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "RS": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "RU": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "SE": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "SA": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "SG": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "SI": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "SK": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "SN": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "SV": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "TH": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "TR": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "TT": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "TW": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "TZ": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "UA": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "UG": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "US": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "UY": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "UZ": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "VE": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "VN": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "ZA": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "ZM": "Unexpected compressed guide content type: text/html; charset=utf-8",
+        "ZW": "Unexpected compressed guide content type: text/html; charset=utf-8"
       },
       "open_epg_feeds_selected": 166,
       "open_epg_feeds_downloaded": 41,
       "open_epg_feed_failures": {
         "AE/uae6": "HTTP Error 404: Not Found",
-        "BG/bulgaria1": "HTTP Error 404: Not Found",
         "BG/bulgaria2": "HTTP Error 404: Not Found",
+        "BG/bulgaria1": "HTTP Error 404: Not Found",
         "BG/bulgaria4": "HTTP Error 404: Not Found",
         "CH/switzerland2": "HTTP Error 404: Not Found",
         "CH/switzerland3": "HTTP Error 404: Not Found",
@@ -721,8 +720,8 @@
         "CZ/czech3": "HTTP Error 404: Not Found",
         "CZ/czech4": "HTTP Error 404: Not Found",
         "DO/dominican1": "HTTP Error 404: Not Found",
-        "EG/egypt1": "HTTP Error 404: Not Found",
         "EC/ecuador1": "HTTP Error 404: Not Found",
+        "EG/egypt1": "HTTP Error 404: Not Found",
         "EE/estonia1": "HTTP Error 404: Not Found",
         "EG/egypt2": "HTTP Error 404: Not Found",
         "GE/georgia1": "HTTP Error 404: Not Found",
@@ -742,8 +741,8 @@
         "IT/italy7": "HTTP Error 404: Not Found",
         "IT/italy8": "HTTP Error 404: Not Found",
         "JP/japan1": "HTTP Error 404: Not Found",
-        "JP/japan3": "HTTP Error 404: Not Found",
         "JP/japan2": "HTTP Error 404: Not Found",
+        "JP/japan3": "HTTP Error 404: Not Found",
         "KE/kenya1": "HTTP Error 404: Not Found",
         "KE/kenya2": "HTTP Error 404: Not Found",
         "KR/korea1": "HTTP Error 404: Not Found",
@@ -785,20 +784,20 @@
         "RS/serbia4": "HTTP Error 404: Not Found",
         "RS/serbia5": "HTTP Error 404: Not Found",
         "SE/sweden1": "HTTP Error 404: Not Found",
-        "SE/sweden3": "HTTP Error 404: Not Found",
         "SE/sweden2": "HTTP Error 404: Not Found",
+        "SE/sweden3": "HTTP Error 404: Not Found",
         "SE/sweden4": "HTTP Error 404: Not Found",
         "SG/singapore1": "HTTP Error 404: Not Found",
-        "SG/singapore3": "HTTP Error 404: Not Found",
         "SG/singapore2": "HTTP Error 404: Not Found",
+        "SG/singapore3": "HTTP Error 404: Not Found",
         "SK/slovakia1": "HTTP Error 404: Not Found",
         "SK/slovakia2": "HTTP Error 404: Not Found",
-        "SN/senegal1": "HTTP Error 404: Not Found",
         "SK/slovakia3": "HTTP Error 404: Not Found",
+        "SN/senegal1": "HTTP Error 404: Not Found",
         "SV/elsalvador1": "HTTP Error 404: Not Found",
         "TH/thailand2": "HTTP Error 404: Not Found",
-        "TR/turkey2": "HTTP Error 404: Not Found",
         "TR/turkey1": "HTTP Error 404: Not Found",
+        "TR/turkey2": "HTTP Error 404: Not Found",
         "TR/turkey3": "HTTP Error 404: Not Found",
         "TR/turkey4": "HTTP Error 404: Not Found",
         "TR/turkey5": "HTTP Error 404: Not Found",
@@ -829,23 +828,23 @@
       "open_epg_feed_results": {
         "AL/albania": {
           "mapped_channels": 11,
-          "programmes_added": 198
+          "programmes_added": 348
         },
         "AR/argentina": {
           "mapped_channels": 25,
-          "programmes_added": 420
+          "programmes_added": 855
         },
         "AT/austria": {
           "mapped_channels": 6,
-          "programmes_added": 82
+          "programmes_added": 494
         },
         "AU/australia": {
           "mapped_channels": 7,
-          "programmes_added": 165
+          "programmes_added": 302
         },
         "BA/bosnia": {
           "mapped_channels": 8,
-          "programmes_added": 315
+          "programmes_added": 297
         },
         "BB/barbados": {
           "mapped_channels": 0,
@@ -853,67 +852,67 @@
         },
         "BE/belgium": {
           "mapped_channels": 7,
-          "programmes_added": 47
+          "programmes_added": 233
         },
         "BO/bolivia": {
           "mapped_channels": 2,
-          "programmes_added": 104
+          "programmes_added": 88
         },
         "BR/brazil": {
           "mapped_channels": 32,
-          "programmes_added": 920
+          "programmes_added": 1640
         },
         "CA/canada": {
           "mapped_channels": 19,
-          "programmes_added": 287
+          "programmes_added": 470
         },
         "DE/germany": {
           "mapped_channels": 30,
-          "programmes_added": 845
+          "programmes_added": 1473
         },
         "DK/denmark": {
-          "mapped_channels": 8,
-          "programmes_added": 415
+          "mapped_channels": 9,
+          "programmes_added": 523
         },
         "ES/spain": {
           "mapped_channels": 58,
-          "programmes_added": 1090
+          "programmes_added": 2724
         },
         "FI/finland": {
           "mapped_channels": 16,
-          "programmes_added": 311
+          "programmes_added": 703
         },
         "FR/france": {
           "mapped_channels": 45,
-          "programmes_added": 280
+          "programmes_added": 2913
         },
         "GB/unitedkingdom": {
           "mapped_channels": 64,
-          "programmes_added": 2204
+          "programmes_added": 2733
         },
         "GR/greece": {
           "mapped_channels": 16,
-          "programmes_added": 439
+          "programmes_added": 661
         },
         "GT/guatemala": {
           "mapped_channels": 2,
-          "programmes_added": 0
+          "programmes_added": 54
         },
         "HN/honduras": {
           "mapped_channels": 7,
-          "programmes_added": 0
+          "programmes_added": 232
         },
         "HR/croatia": {
           "mapped_channels": 14,
-          "programmes_added": 375
+          "programmes_added": 906
         },
         "ID/indonesia": {
           "mapped_channels": 23,
-          "programmes_added": 602
+          "programmes_added": 935
         },
         "IE/ireland": {
           "mapped_channels": 9,
-          "programmes_added": 194
+          "programmes_added": 256
         },
         "IL/israel": {
           "mapped_channels": 0,
@@ -921,11 +920,11 @@
         },
         "IN/india": {
           "mapped_channels": 226,
-          "programmes_added": 6847
+          "programmes_added": 10357
         },
         "IS/iceland": {
           "mapped_channels": 3,
-          "programmes_added": 152
+          "programmes_added": 193
         },
         "JM/jamaica": {
           "mapped_channels": 0,
@@ -933,43 +932,43 @@
         },
         "LT/lithuania": {
           "mapped_channels": 8,
-          "programmes_added": 469
+          "programmes_added": 441
         },
         "MD/moldova": {
           "mapped_channels": 4,
-          "programmes_added": 140
+          "programmes_added": 258
         },
         "NL/netherlands": {
           "mapped_channels": 13,
-          "programmes_added": 658
+          "programmes_added": 1045
         },
         "NO/norway": {
           "mapped_channels": 5,
-          "programmes_added": 227
+          "programmes_added": 274
         },
         "NZ/newzealand": {
           "mapped_channels": 11,
-          "programmes_added": 6
+          "programmes_added": 334
         },
         "PE/peru": {
           "mapped_channels": 8,
-          "programmes_added": 209
+          "programmes_added": 341
         },
         "PL/poland": {
           "mapped_channels": 113,
-          "programmes_added": 707
+          "programmes_added": 3671
         },
         "PT/portugal": {
           "mapped_channels": 15,
-          "programmes_added": 256
+          "programmes_added": 409
         },
         "RO/romania": {
           "mapped_channels": 31,
-          "programmes_added": 249
+          "programmes_added": 1250
         },
         "RU/russia": {
           "mapped_channels": 71,
-          "programmes_added": 2388
+          "programmes_added": 2788
         },
         "SA/saudiarabia": {
           "mapped_channels": 0,
@@ -977,7 +976,7 @@
         },
         "SI/slovenia": {
           "mapped_channels": 3,
-          "programmes_added": 87
+          "programmes_added": 82
         },
         "TT/trinidad": {
           "mapped_channels": 0,
@@ -985,454 +984,21 @@
         },
         "UA/ukraine": {
           "mapped_channels": 16,
-          "programmes_added": 348
+          "programmes_added": 483
         },
         "UY/uruguay": {
           "mapped_channels": 0,
           "programmes_added": 0
         }
       },
-      "direct_provider_programmes_added": 72494,
-      "base_iptv_org_programmes_kept": 5026,
-      "country_feed_results": {
-        "AD": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "AE": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "AL": {
-          "mapped_channels": 8,
-          "programmes_added": 463
-        },
-        "AM": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "AR": {
-          "mapped_channels": 16,
-          "programmes_added": 1216
-        },
-        "AT": {
-          "mapped_channels": 8,
-          "programmes_added": 818
-        },
-        "AU": {
-          "mapped_channels": 8,
-          "programmes_added": 523
-        },
-        "BA": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "BB": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "BE": {
-          "mapped_channels": 5,
-          "programmes_added": 461
-        },
-        "BG": {
-          "mapped_channels": 6,
-          "programmes_added": 621
-        },
-        "BO": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "BR": {
-          "mapped_channels": 18,
-          "programmes_added": 2082
-        },
-        "BS": {
-          "mapped_channels": 3,
-          "programmes_added": 240
-        },
-        "BY": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "CA": {
-          "mapped_channels": 24,
-          "programmes_added": 1439
-        },
-        "CH": {
-          "mapped_channels": 14,
-          "programmes_added": 1467
-        },
-        "CI": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "CL": {
-          "mapped_channels": 8,
-          "programmes_added": 508
-        },
-        "CN": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "CO": {
-          "mapped_channels": 15,
-          "programmes_added": 1478
-        },
-        "CR": {
-          "mapped_channels": 6,
-          "programmes_added": 313
-        },
-        "CU": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "CW": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "CY": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "CZ": {
-          "mapped_channels": 4,
-          "programmes_added": 903
-        },
-        "DE": {
-          "mapped_channels": 22,
-          "programmes_added": 1903
-        },
-        "DK": {
-          "mapped_channels": 4,
-          "programmes_added": 447
-        },
-        "DO": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "EC": {
-          "mapped_channels": 6,
-          "programmes_added": 262
-        },
-        "EE": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "EG": {
-          "mapped_channels": 1,
-          "programmes_added": 70
-        },
-        "ES": {
-          "mapped_channels": 38,
-          "programmes_added": 3170
-        },
-        "FI": {
-          "mapped_channels": 13,
-          "programmes_added": 1073
-        },
-        "FR": {
-          "mapped_channels": 36,
-          "programmes_added": 4130
-        },
-        "GE": {
-          "mapped_channels": 1,
-          "programmes_added": 12
-        },
-        "GH": {
-          "mapped_channels": 5,
-          "programmes_added": 89
-        },
-        "GR": {
-          "mapped_channels": 16,
-          "programmes_added": 842
-        },
-        "GT": {
-          "mapped_channels": 2,
-          "programmes_added": 134
-        },
-        "HK": {
-          "mapped_channels": 3,
-          "programmes_added": 353
-        },
-        "HN": {
-          "mapped_channels": 7,
-          "programmes_added": 433
-        },
-        "HR": {
-          "mapped_channels": 19,
-          "programmes_added": 1995
-        },
-        "HU": {
-          "mapped_channels": 34,
-          "programmes_added": 3131
-        },
-        "ID": {
-          "mapped_channels": 10,
-          "programmes_added": 564
-        },
-        "IE": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "IL": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "IN": {
-          "mapped_channels": 91,
-          "programmes_added": 9991
-        },
-        "IS": {
-          "mapped_channels": 2,
-          "programmes_added": 121
-        },
-        "IT": {
-          "mapped_channels": 29,
-          "programmes_added": 3168
-        },
-        "JM": {
-          "mapped_channels": 1,
-          "programmes_added": 46
-        },
-        "JP": {
-          "mapped_channels": 1,
-          "programmes_added": 41
-        },
-        "KE": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "KR": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "LB": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "LT": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "LU": {
-          "mapped_channels": 2,
-          "programmes_added": 83
-        },
-        "LV": {
-          "mapped_channels": 2,
-          "programmes_added": 181
-        },
-        "MA": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "MD": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "ME": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "MK": {
-          "mapped_channels": 9,
-          "programmes_added": 933
-        },
-        "ML": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "MT": {
-          "mapped_channels": 2,
-          "programmes_added": 177
-        },
-        "MW": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "MX": {
-          "mapped_channels": 7,
-          "programmes_added": 330
-        },
-        "MY": {
-          "mapped_channels": 8,
-          "programmes_added": 707
-        },
-        "MZ": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "NA": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "NG": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "NI": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "NL": {
-          "mapped_channels": 3,
-          "programmes_added": 777
-        },
-        "NO": {
-          "mapped_channels": 3,
-          "programmes_added": 352
-        },
-        "NZ": {
-          "mapped_channels": 11,
-          "programmes_added": 516
-        },
-        "PA": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "PE": {
-          "mapped_channels": 5,
-          "programmes_added": 373
-        },
-        "PH": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "PK": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "PL": {
-          "mapped_channels": 94,
-          "programmes_added": 5303
-        },
-        "PR": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "PS": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "PT": {
-          "mapped_channels": 12,
-          "programmes_added": 543
-        },
-        "PY": {
-          "mapped_channels": 5,
-          "programmes_added": 260
-        },
-        "QA": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "RO": {
-          "mapped_channels": 25,
-          "programmes_added": 2033
-        },
-        "RS": {
-          "mapped_channels": 17,
-          "programmes_added": 1349
-        },
-        "RU": {
-          "mapped_channels": 7,
-          "programmes_added": 459
-        },
-        "SA": {
-          "mapped_channels": 6,
-          "programmes_added": 0
-        },
-        "SE": {
-          "mapped_channels": 6,
-          "programmes_added": 386
-        },
-        "SG": {
-          "mapped_channels": 3,
-          "programmes_added": 373
-        },
-        "SI": {
-          "mapped_channels": 6,
-          "programmes_added": 61
-        },
-        "SK": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "SN": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "SV": {
-          "mapped_channels": 4,
-          "programmes_added": 190
-        },
-        "TH": {
-          "mapped_channels": 1,
-          "programmes_added": 114
-        },
-        "TR": {
-          "mapped_channels": 23,
-          "programmes_added": 1535
-        },
-        "TT": {
-          "mapped_channels": 3,
-          "programmes_added": 268
-        },
-        "TW": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "TZ": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "UA": {
-          "mapped_channels": 1,
-          "programmes_added": 26
-        },
-        "UG": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "US": {
-          "mapped_channels": 202,
-          "programmes_added": 17110
-        },
-        "UY": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "UZ": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "VE": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "VN": {
-          "mapped_channels": 7,
-          "programmes_added": 795
-        },
-        "ZA": {
-          "mapped_channels": 1,
-          "programmes_added": 76
-        },
-        "ZM": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        },
-        "ZW": {
-          "mapped_channels": 0,
-          "programmes_added": 0
-        }
-      },
-      "programme_records_in_merged_guide": 179373,
-      "unique_playlist_channels_with_programmes": 3296,
-      "coverage_percent_of_tvg_ids": 12.32,
-      "xmltv_size_bytes": 102584952,
-      "xmltv_gzip_size_bytes": 14471660,
+      "direct_provider_programmes_added": 72259,
+      "base_iptv_org_programmes_kept": 37166,
+      "country_feed_results": {},
+      "programme_records_in_merged_guide": 150191,
+      "unique_playlist_channels_with_programmes": 3291,
+      "coverage_percent_of_tvg_ids": 12.3,
+      "xmltv_size_bytes": 76110682,
+      "xmltv_gzip_size_bytes": 10451777,
       "match_policy": "Exact TVG/XMLTV ID, or exact normalized display-name match in the same country when unambiguous. No fuzzy name matching and no synthetic programmes.",
       "guide_source": "Direct iptv-org/epg site scrapes, iptv-epg.org country guides, Open-EPG public country guides, and the previous XMLTV guide as a fallback.",
       "filtered_categories": "Unsafe or inappropriate channel labels and programme titles/descriptions are excluded.",
